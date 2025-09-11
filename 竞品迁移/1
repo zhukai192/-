@@ -1,0 +1,33 @@
+
+上线后需要更换图片
+https://statics.123957.com/static/app_pro/a/pic_equity_contrast_light.png
+https://statics.123957.com/static/app_pro/b/pic_equity_contrast_light.png
+https://statics.123957.com/static/app_pro/b/pic_svipequity_light.png
+
+上线后需要在这个路径https://statics.123yx.com/applet/pro/static/problem下增加图片migration.svg
+
+3.6.2.2添加第三方网盘分享链接，文本框中提示：“支持百度网盘、115网盘、阿里云盘、迅雷云盘、天翼云盘文件迁入\n请确保只有一个分享链接”，话术可在manager后台配置  没写成活的
+
+3.6.1 选中态的tab展示利益点，话术支持配置（manager后台)
+
+frontend src\enum\member.ts 
+
+ssr  src\api\member.ts 的mockaaa要替换
+
+
+
+src\pages\Member\components\UserDirectInfo\index.tsx get(userInfo, [mockbbb]) > 0 确定要和0比较?  要做限制 可能有极端情况 能看到 但不能跳转
+
+src\models\userInfo.ts 有mock
+
+src\pages\Member\components\UserDirectInfo\index.tsx 有mockbbb
+
+src\models\useVipData.ts 有mock
+
+src\pages\userStatistics\const.ts 有3个mock
+
+线上manage账号:18616550472  axt0206@ 
+
+getMigrationInfo 和handleTaskList 和AutoAssistedMigration有mock
+
+src\pages\orderManage\const.tsx 有 mockZhiding mockQuanpan
