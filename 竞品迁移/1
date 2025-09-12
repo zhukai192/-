@@ -17,6 +17,7 @@ ssr  src\api\member.ts 的mockaaa要替换
 
 src\pages\Member\components\UserDirectInfo\index.tsx get(userInfo, [mockbbb]) > 0 确定要和0比较?  要做限制 可能有极端情况 能看到 但不能跳转
 
+
 src\models\userInfo.ts 有mock
 
 src\pages\Member\components\UserDirectInfo\index.tsx 有mockbbb
@@ -35,4 +36,7 @@ manager:
 src\access.ts src\app.tsx 有mock 
 operator/user/list 需要后端加新的权限字段
 云桌面状态看板 需要接口 
-src\pages\AssistedMigrationResourcePool\components\PhysicalMachine\index.tsx 有mock
+src\pages\AssistedMigrationResourcePool\components\PhysicalMachine\index.tsx 
+有mock req  新增物理机状态  res 新增物理机状态 云桌面是否故障 适用范围	备注	绑定任务	绑定CD2	绑定115账号	绑定百度账号	绑定迅雷账号 字段
+
+cloud-desktop/resource-pool/update req 增加 云桌面是否故障 字段 删除status字段
