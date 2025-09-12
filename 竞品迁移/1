@@ -15,7 +15,6 @@ frontend src\enum\member.ts
 ssr  src\api\member.ts 的mockaaa要替换
 
 
-
 src\pages\Member\components\UserDirectInfo\index.tsx get(userInfo, [mockbbb]) > 0 确定要和0比较?  要做限制 可能有极端情况 能看到 但不能跳转
 
 src\models\userInfo.ts 有mock
@@ -31,3 +30,9 @@ src\pages\userStatistics\const.ts 有3个mock
 getMigrationInfo 和handleTaskList 和AutoAssistedMigration有mock
 
 src\pages\orderManage\const.tsx 有 mockZhiding mockQuanpan
+
+manager:
+src\access.ts src\app.tsx 有mock 
+operator/user/list 需要后端加新的权限字段
+云桌面状态看板 需要接口 
+src\pages\AssistedMigrationResourcePool\components\PhysicalMachine\index.tsx 有mock
