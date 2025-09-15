@@ -32,11 +32,28 @@ getMigrationInfo 和handleTaskList 和AutoAssistedMigration有mock
 
 src\pages\orderManage\const.tsx 有 mockZhiding mockQuanpan
 
+****************************
+
 manager:
 src\access.ts src\app.tsx 有mock 
 operator/user/list 需要后端加新的权限字段
-云桌面状态看板 需要接口 
+
+云桌面状态看板 需要新增接口 
 src\pages\AssistedMigrationResourcePool\components\PhysicalMachine\index.tsx 
 有mock req  新增物理机状态  res 新增物理机状态 云桌面是否故障 适用范围	备注	绑定任务	绑定CD2	绑定115账号	绑定百度账号	绑定迅雷账号 字段
 
 cloud-desktop/resource-pool/update req 增加 云桌面是否故障 字段 删除status字段
+
+需要确认批量新增是否是导入?
+
+src\pages\AccountResourcePool\index.tsx 有mock
+需要新增:
+获取账号状态看板接口
+获取云桌面管理查询接口
+删除接口
+新增
+批量新增
+下载
+编辑
+
+****************************
