@@ -19,7 +19,7 @@
 优化前:主应用chunk4.19MB
 优化后:主应用chunk1.41MB
 
-测试环境dev2的DOMContentLoaded的20次测试的平均值:
+测试环境dev2的官方页面的DOMContentLoaded的20次测试的平均值:
 优化前:1.7595秒
 优化后:1.1755秒
 
