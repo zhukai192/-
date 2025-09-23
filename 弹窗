@@ -1,0 +1,32 @@
+# web/h5
+获取userinfo时判断activity_js_url
+#### 有值:
+1.创建script 把env,uid,platform作为参数 挂在body 
+2.js 根据platform 渲染web/h5
+3.关闭时向后端传参uid和platform 
+4.关闭成功后销毁dom
+#### 无值:不操作
+
+# pc
+获取userinfo时判断activity_js_url
+#### 有值:
+1.创建script 把env,uid,platform作为参数 挂在body 
+2.js 根据platform 渲染pc
+3.关闭时向后端传参uid和platform 
+4.关闭成功后销毁dom
+#### 无值:不操作
+
+# app
+获取userinfo时判断activity_js_url
+#### 有值:
+1.打开webview 把 env,uid,platform,activity_js_url作为参数 传给html
+2 html 里通过script 打开activity_js_url 传参env,uid,platform加载js
+3.js 根据platform 渲染app的蒙层中间的内容区域
+4.关闭时向后端传参uid和platform 
+5.关闭成功后销毁dom, 向app通信关闭webview
+
+#### 无值:不操作
+
+
+frotend ssr share web-nexus
+4个feat/customized-modal
