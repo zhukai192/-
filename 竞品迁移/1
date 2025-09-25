@@ -1,3 +1,5 @@
+frontend 123pan-ssr manager
+feat/cd2-automatic-migration
 
 上线后需要更换图片
 https://statics.123957.com/static/app_pro/a/pic_equity_contrast_light.png
@@ -6,32 +8,14 @@ https://statics.123957.com/static/app_pro/b/pic_svipequity_light.png
 
 上线后需要在这个路径https://statics.123yx.com/applet/pro/static/problem下增加图片migration.svg
 
-
-
-frontend src\enum\member.ts 
-
-ssr  src\api\member.ts 的mockaaa要替换
-
-
-src\pages\Member\components\UserDirectInfo\index.tsx get(userInfo, [mockbbb]) > 0 确定要和0比较?  要做限制 可能有极端情况 能看到 但不能跳转
-
-
-src\models\userInfo.ts 有mock
-
-src\pages\Member\components\UserDirectInfo\index.tsx 有mockbbb
-
-src\models\useVipData.ts 有mock
-
-线上manage账号:18616550472  axt0206@ 
-
-getMigrationInfo 和handleTaskList 和AutoAssistedMigration有mock
+****************************
+123pan-ssr:
 
 ****************************
 frontend:
-src\pages\AutoAssistedMigration\AutoAssistedMigrationContent.tsx 有mock
+主站获取配置 getCloudDiskConfig 有mock
 
 ****************************
-
 manager:
 src\pages\product\index.tsx 有mock
 src\pages\migration\index.tsx 有mock
