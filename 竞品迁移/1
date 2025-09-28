@@ -1,4 +1,4 @@
-frontend 123pan-ssr manager
+frontend 123pan-ssr manager 小程序
 feat/cd2-automatic-migration
 
 上线后需要更换图片
@@ -10,35 +10,9 @@ https://statics.123957.com/static/app_pro/b/pic_svipequity_light.png
 
 ****************************
 123pan-ssr:
-
 ****************************
 frontend:
-主站获取配置 getCloudDiskConfig 有mock
-
+缺少天翼切图
 ****************************
-manager:
-src\pages\product\index.tsx 有mock
-src\pages\migration\index.tsx 有mock
-
-src\access.ts src\app.tsx 有mock 
-operator/user/list 需要后端加新的权限字段
-
-云桌面状态看板 需要新增接口 
-src\pages\AssistedMigrationResourcePool\components\PhysicalMachine\index.tsx 
-有mock req  新增物理机状态  res 新增物理机状态 云桌面是否故障 适用范围	备注	绑定任务	绑定CD2	绑定115账号	绑定百度账号	绑定迅雷账号 字段
-
-cloud-desktop/resource-pool/update req 增加 云桌面是否故障 字段 删除status字段
-
-需要确认批量新增是否是导入?
-
-src\pages\AccountResourcePool\index.tsx 有mock
-需要新增:
-获取账号状态看板接口
-获取云桌面管理查询接口
-删除接口
-新增
-批量新增
-下载
-编辑
-
+manager-06没文档 没联调
 ****************************
