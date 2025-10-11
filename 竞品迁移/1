@@ -8,11 +8,8 @@ https://statics.123957.com/static/app_pro/b/pic_svipequity_light.png
 
 上线后需要在这个路径https://statics.123yx.com/applet/pro/static/problem下增加图片migration.svg
 
-****************************
-123pan-ssr:
-****************************
-frontend:
-缺少天翼切图
-****************************
-manager-06没文档 没联调
-****************************
+
+prd里
+3.5.4.1 任务信息 的所有链接相关的code
+3.9.4 权益不足阻断弹窗的所有链接相关的code
+凌峰还没有给前端提供 两位看下啥时候能提供一下
