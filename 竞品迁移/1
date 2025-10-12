@@ -13,3 +13,16 @@ prd里
 3.5.4.1 任务信息 的所有链接相关的code
 3.9.4 权益不足阻断弹窗的所有链接相关的code
 凌峰还没有给前端提供 两位看下啥时候能提供一下
+
+
+src\pages\AutoAssistedMigration\components\TaskInfo\index.tsx  4个任务信息的code等后端给
+mock1 = 99991,
+  mock2 = 99992,
+  mock3 = 99993,
+  mock4 = 99994,
+
+
+EErrorCode.ErrorTimeNotEnoughTip  改成 全盘权益即将耗尽 的链接包
+  全局搜EErrorCode.mock1  代表 迁移权益即将耗尽 的链接包
+
+  EErrorCode.mock2 代表 链接转存，超出剩余转存流量
