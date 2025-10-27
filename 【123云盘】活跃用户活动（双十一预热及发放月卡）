@@ -1,1 +1,11 @@
 每天按系统时间更换图片
+
+
+feat/Shopping-11-11
+
+
+预发布:https://statics.123pan.com/static-by-custom/utils-canary/customizedModals/
+生成:https://statics.123pan.com/static-by-custom/utils-prod/customizedModals/
+测试:https://statics.123pan.com/static-by-custom/utils-dev/customizedModals/
+
+发布的时候要让后端部署预生产和生产链接
