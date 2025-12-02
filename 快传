@@ -1,0 +1,13 @@
+Nimbus
+feat/quick-upload-11-26
+
+Web-Nexus
+feat/quick-upload-11-26
+
+要发流水线
+测试
+https://qrcode.123panpay.com/h5/payment/v3/pro/A/index.html
+预发
+https://qrcode.123panpay.com/h5/payment/v3/dev/A/index.html
+生产
+https://qrcode.123panpay.com/h5/payment/v3/pro/B/index.html
