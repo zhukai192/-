@@ -1,0 +1,34 @@
+设置相关的接口5个 
+jsbrige未开始
+音乐列表无法多选
+ // 目前写死为周杰伦  搜索所有周杰伦 所有TODO
+本地音频 数据源没做
+
+21接口  
+获取文件分类枚举列表仅用来获取'全部音频列表接口'的入参, 不再请求,直接写死
+全部音频列表接口/file/category/list
+播单列表接口/audio/song/directory
+获取播单中的音乐列表/audio/song/${id}/list
+创建音乐播单/audio/song/directory
+删除音乐播单/audio/song/directory/remove
+添加音乐到播单/audio/song
+删除播单的歌曲/audio/song/remove
+获取上传播单图片鉴权(不调接口调jsb)
+播单图片校验(不调接口调jsb, 创建/更新播单 → 校验成功后使用 key 创建或更新播单) 
+获取最近播放列表/audio/recently/play/list
+更新音乐播放时间(不调接口 播放音频的时候app端自动更新)
+删除最近播放记录/audio/recently/play/remove
+获取音乐收藏列表/audio/collection/list
+判断音乐是否已收藏/api/audio/{file_id}/exist/collection
+收藏/取消收藏音乐/audio/collection/list/status
+获取文件下载地址(不调接口,app的接口)
+
+
+app嵌套web任务:
+
+1换接口-今天下班前完成
+2jsbrige-0%(明天开始,预估需要1天时间,但大可能被app端拖慢进度)
+3差缺补漏用例-0%(预估需要1天时间)
+
+竞品网盘任务:
+将
