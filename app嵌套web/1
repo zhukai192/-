@@ -1,14 +1,14 @@
-设置相关的接口5个 
 jsbrige未开始
 音乐列表无法多选
  // 目前写死为周杰伦  搜索所有周杰伦 所有TODO
 本地音频 数据源没做
 
-21接口  
-获取文件分类枚举列表仅用来获取'全部音频列表接口'的入参, 不再请求,直接写死
+音乐模块:21个接口  
+获取文件分类枚举列表(仅用来获取'全部音频列表接口'的入参,不再请求,直接写死1)
 全部音频列表接口/file/category/list
 播单列表接口/audio/song/directory
 获取播单中的音乐列表/audio/song/${id}/list
+修改播单名称/audio/song/directory
 创建音乐播单/audio/song/directory
 删除音乐播单/audio/song/directory/remove
 添加音乐到播单/audio/song
@@ -19,16 +19,18 @@ jsbrige未开始
 更新音乐播放时间(不调接口 播放音频的时候app端自动更新)
 删除最近播放记录/audio/recently/play/remove
 获取音乐收藏列表/audio/collection/list
-判断音乐是否已收藏/api/audio/{file_id}/exist/collection
+判断音乐是否已收藏/api/audio/file_id/exist/collection
 收藏/取消收藏音乐/audio/collection/list/status
 获取文件下载地址(不调接口,app的接口)
+判断文件是否存在(播放列表不再持久化所以不需要它了)
+重命名音乐文件/file/rename
+添加文件夹到播单/audio/song/directory/add(文件列表和收藏夹调用,音乐模块没有)
+查询添加文件夹到播单的结果/audio/song/directory/status(文件列表和收藏夹调用,音乐模块没有)
 
 
-app嵌套web任务:
+设置模块:5个接口
+退出登录/api/user/logout
+获取验证码(易哥已完成)
+注销账号(易哥已完成)
+检查版本更新(app端启动程序时调用,jsb获取版本号和交互)
 
-1换接口-今天下班前完成
-2jsbrige-0%(明天开始,预估需要1天时间,但大可能被app端拖慢进度)
-3差缺补漏用例-0%(预估需要1天时间)
-
-竞品网盘任务:
-将
