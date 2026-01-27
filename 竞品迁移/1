@@ -13,3 +13,11 @@ feat/cd2-automatic-migration
 h5会员特权图:
 测试https://statics.123957.com/static/app_dev/pic_svipequity_light.png
 线上https://statics.123957.com/static/app_pro/b/pic_svipequity_light.png
+
+隐藏了3处代码 后面正是上线会放开
+D:\work\frontend\src\pages\OfficialWebsite\constants.tsx
+D:\work\frontend\src\pages\OfficialWebsite\components\MoveCard\index.tsx
+D:\work\frontend\src\pages\Problem\const.tsx
+
+2个项目没上线
+123pan-ssr 小程序
