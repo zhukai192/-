@@ -16,7 +16,7 @@ feat/mainApiOrigin
 app嵌套h5没换
 
 
-https://dev-api.123pan.cn:8080/api/user/info
+https://dev2-api.123pan.cn:8443/api/user/info
 
 /api/user/info
 /api/offline_download/task/status
