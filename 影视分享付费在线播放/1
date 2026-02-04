@@ -1,2 +1,25 @@
 phoenix-share
 feat/pay-film-share
+frontend-manager
+feat/pay-film-share
+Web-Nexus
+feat/pay-film-share
+
+3.2.2web用户侧:
+
+只做 1.2 交互说明的'中部区域'
+
+2. 2分钟试看区:
+只做  2.2 交互说明的(7)（8）
+
+3.付费弹窗:
+全做
+
+4. 视频播放页:
+全不做
+
+5. 播放兜底机制
+全做
+
+6. 售后页面
+全做
