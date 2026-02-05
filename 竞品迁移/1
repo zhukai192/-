@@ -1,4 +1,4 @@
-frontend 123pan-ssr  小程序
+frontend 123pan-ssr  manage
 feat/cd2-automatic-migration
 
 小程序/h5权益图:
@@ -14,12 +14,18 @@ h5会员特权图:
 测试https://statics.123957.com/static/app_dev/pic_svipequity_light.png
 线上https://statics.123957.com/static/app_pro/b/pic_svipequity_light.png
 
-隐藏了3处代码 后面正是上线会放开
-D:\work\frontend\src\pages\OfficialWebsite\constants.tsx
-D:\work\frontend\src\pages\OfficialWebsite\components\MoveCard\index.tsx
-D:\work\frontend\src\pages\Problem\const.tsx
-
 2个项目没上线
-123pan-ssr 小程序
+123pan-ssr
+; 小程序
+; 小程序不上了
+; 小程序版本管理 描述
 
-小程序版本管理 描述
+
+等权益图
+
+1、在pc和web端工具中心，放两个入口，云桌面和跨盘迁移（注意，新版logo）（一键迁入根据后台配置返回，指定UID、全部用户可见或隐藏），去掉3.1.0以下数据迁移进入云桌面，3.1.0以上进入跨盘迁移逻辑）
+等雷哥
+
+6、增加web分享页（运营配置）、云盘banner非会员用户banner图 D:\work\frontend\src\components\VipBanner\index.tsx 等ui
+
+7、当用户进入web端/pc端的跨盘迁移页面时，赠送100GB/月指定文件迁移流量 等接口和ui
