@@ -25,3 +25,20 @@ feat/pay-film-share
 全做
 
 Web-Nexus 要发cdn
+
+需要回滚feat/pay-film-share-1的commit 'feat: 本地调试后面需要回滚'
+
+D:\work\phoenix-share\src\components\VideoPlayer\index.tsx
+
+ 
+<div>mock11111</div>
+                    <div>mock2222</div>
+
+                    https://dev5.123pan.com:8443/s/Ip1ZVv-P6pi3
+
+
+流量足:                    
+17691099156
+111111
+
+https://dev5.123pan.com:8443/s/Ip1ZVv-P6pi3?notoken=1

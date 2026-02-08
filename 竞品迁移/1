@@ -3,8 +3,13 @@ feat/cd2-automatic-migration
 
 小程序/h5权益图:
 测试https://statics.123957.com/static/app_dev/pic_equity_contrast_light.png
+测试https://statics.123957.com/static/app_dev/pic_equity_contrast_dark.png
 预发https://statics.123957.com/static/app_pro/a/pic_equity_contrast_light.png
+预发https://statics.123957.com/static/app_pro/a/pic_equity_contrast_dark.png
 线上https://statics.123957.com/static/app_pro/b/pic_equity_contrast_light.png
+线上https://statics.123957.com/static/app_pro/b/pic_equity_contrast_dark.png
+
+
 
 小程序常见问题icon图:
 测试https://statics.123yx.com/applet/dev/static/problem/migration.svg
@@ -14,18 +19,11 @@ h5会员特权图:
 测试https://statics.123957.com/static/app_dev/pic_svipequity_light.png
 线上https://statics.123957.com/static/app_pro/b/pic_svipequity_light.png
 
-2个项目没上线
-123pan-ssr
+
 ; 小程序
 ; 小程序不上了
 ; 小程序版本管理 描述
 
 
-等权益图
 
-1、在pc和web端工具中心，放两个入口，云桌面和跨盘迁移（注意，新版logo）（一键迁入根据后台配置返回，指定UID、全部用户可见或隐藏），去掉3.1.0以下数据迁移进入云桌面，3.1.0以上进入跨盘迁移逻辑）
-等雷哥
 
-6、增加web分享页（运营配置）、云盘banner非会员用户banner图 D:\work\frontend\src\components\VipBanner\index.tsx 等ui
-
-7、当用户进入web端/pc端的跨盘迁移页面时，赠送100GB/月指定文件迁移流量 等接口和ui
