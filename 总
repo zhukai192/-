@@ -1,15 +1,1 @@
-    UserPurchaseVipModal	下载限流时的「会员购买」或「按次付费」主弹窗（TrafficPayModalType.PayVip / PayEither 两种模式，同一组件）
-2	PayOkModal	支付成功 → 点击「立即下载」
-3	PayPerUseModal	按次付费下载入口弹窗
-4	DoubleConfirmationModal	二次确认：选「会员」还是「按次」
-5	支付方式选择（H5Modal）	选支付宝/微信，在 UserPurchaseVipModal、PayPerUseModal 等里复用
-6	NoLoginPayModal	免登录时的「登录 or 扫码付费」弹窗
-7	MobilePaymentOptionsModal	免登录/打赏时的「支付宝/微信」选择（名称带 Mobile，Web 也会用）
-8	PayDownloadUrlErrorModal	免登录/按次下载「获取相关信息错误」，引导联系客服
-9	PayShareContentErrorModal	内容付费「获取相关信息错误」，引导售后申请
-10	PaidInterception 内流量费弹窗	wrapClassName='pay-details-modal-web'，标题「资源提取流量费收费标准」
-11	SendGiftModal	打赏弹窗
-12	DownloadRoutesModal	支付成功后的下载引导（已成功支付¥…、下载链接）
-13	NoLoginDownloadResultModal	免登录付费下载结果（样式类名 no-login-download-result-modal）
-
-mock一下数据 让 PaidInterception 组件展示 
+2个需求的自测
