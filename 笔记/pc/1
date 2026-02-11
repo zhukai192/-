@@ -1,0 +1,6 @@
+electron在登录页123pan点10下,打开调试器,ctrl+shift+i可以开发 切环境mfydev1 mfypr ctrl+shift+c
+pc如果webview是其他域名,就把D:\新建文件夹\123pan\web-file\frontend的dist换一下 删除C:\Users\Administrator\AppData\Roaming\123pan的config.json
+pc端出现javascript error清理config.json就可以
+pc端想替换首页把web-file\frontend的pcdist替换
+客户端dev7的环境变量是testuser
+node16 npm start+npm run watchElectron

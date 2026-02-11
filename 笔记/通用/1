@@ -1,0 +1,7 @@
+删除getLogin.js和getTokenLoading就不走单点登录了,需要重启
+C:\Users\Administrator\Documents\ShareX\Screenshots
+有git弹窗就git clone走一遍流程
+友盟点击小程序统计进入test页面
+线上manage账号:18616550472  axt0206@ 
+gitlab:zhukai@123pan.com 59
+serve  --cors  -p 8080 ./

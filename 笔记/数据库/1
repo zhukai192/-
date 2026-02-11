@@ -1,0 +1,10 @@
+数据库
+test123pan.mysql.polardb.rds.aliyuncs.com:3306 
+账号：dev 
+密码：4a46687feb63c819ab
+app升级版本
+ select * from base_config WHERE `key` LIKE "app_resource_update_config%";
+修改流量
+select * from user_self_traffic WHERE user_id = 1814442772;
+10737418240不足
+0足

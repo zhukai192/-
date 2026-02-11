@@ -1,0 +1,6 @@
+app常见问题顶部标题的右侧点2下  输入mfy789 
+test里有公共组件
+所有svg都要把path标签的stroke="currentColor"
+所有less的颜色只有变量且小驼峰
+less的nomal fontfamiliy要删除
+发包改package.json改版本号,然后jenkins基于dev1分支build,最后告诉后端惠余淮即可
