@@ -4,5 +4,6 @@ C:\Users\Administrator\Documents\ShareX\Screenshots
 友盟点击小程序统计进入test页面
 线上manage账号:18616550472  axt0206@ 
 gitlab:zhukai@123pan.com 59
-serve  --cors  -p 8080 ./
+serve  --cors  -p 3001 ./
 oa 需求发布申请 只写标题/研发/测试 在研发审批的时候写服务和分支
+mac 密码yl123456

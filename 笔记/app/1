@@ -4,3 +4,5 @@ test里有公共组件
 所有less的颜色只有变量且小驼峰
 less的nomal fontfamiliy要删除
 发包改package.json改版本号,然后jenkins基于dev1分支build,最后告诉后端惠余淮即可
+
+feat/localServer 本地server 执行build:preview+preview等于执行prod
