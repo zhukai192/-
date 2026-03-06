@@ -10,10 +10,3 @@
 refactor/zk-change-old-api
 
 
-
-第三方挂载-ios打开页面白屏
-frontend
-fix/ios-safari-polyfill-load-order
-第三方挂载-添加应用选择授权目录时，页面弹窗展示错误
-frontend
-fix/thirdparty-mount-dir-modal
