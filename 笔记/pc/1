@@ -8,3 +8,6 @@ node16 npm start+npm run watchElectron
 pc同步frontend代码
 改版本号 => 跑完web流水线 => 后台 => 版本公告管理 => pc嵌套web版本管理 => web下载地址(复制上一个然后+1) => 可使用的客户端版本号(要和测试商量选哪一个,可能冲掉其他人代码)
 如果没生效, 检查一下流水线的oss配置
+
+或
+在frontend里pnpm buildPCMicro 将pcdist的zip解压, 删除安装目录/123pan/web-file的new, 刚刚解压的全部粘贴替换到frontend里
