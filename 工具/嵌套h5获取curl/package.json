@@ -1,0 +1,13 @@
+{
+  "name": "nested-h5-fetch-curl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "从 input.txt 读取 localhost 代理 cURL/URL，替换为 dev2 后写入 output.txt",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

@@ -1,0 +1,28 @@
+curl 'https://dev2.123pan.com:8443/api/user/get_vCodeV2?600309300=1774947632-9870329-701455793' \
+  -H 'Accept: application/json, text/plain, */*' \
+  -H 'Accept-Language: zh-CN,zh;q=0.9' \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzU1NTE2MTUsImlhdCI6MTc3NDk0NjgxNSwiaWQiOjE4MTQ0NDkyMzksIm1haWwiOiJ6aG9uZ3dlaUAxMjNwYW4uY29tIiwibmlja25hbWUiOiLlpKkgIOmAmuiLkTI05Lq65b6XIiwic3VwcGVyIjpmYWxzZSwidXNlcm5hbWUiOjE1Njg2Mjc1MjYwLCJ2Ijo5OX0.5lAPveusVD05YlUc4FncJljW3dhU9JmriJHvagtzW7E' \
+  -H 'Cache-Control: no-cache' \
+  -H 'Connection: keep-alive' \
+  -H 'Content-Type: application/json' \
+  -b '_c_WBKFRo=dWH0kPChStbDahTszXThMCS6JK2PaqLaJptdtT5c; UM_distinctid=19c08afbfb5a55-0a126221dd15858-26061d51-1fa400-19c08afbfb61ead; _bl_uid=dgm73kXgzs76qvhLkn0mv4swRswt; Hm_lvt_d815f2e1f682c86565c1063aafaef292=1773134841,1773364919,1773657574,1773805913; CNZZDATA1280304515=2047149424-1769672262-http%253A%252F%252Flocalhost%253A3000%252F%7C1774337438; tfstk=gsiSHyDgR_f7CsvJ9_JVh9Mg6LrQPK-wO9wKIvBLwuhEOWGEMXPzaW8AHJ2L97Fz2ofQL47h8YLKHoHi6XaHEWPLOXkKzK-wbYDuxkEB_h-aTxq3y0NdTkEuDt18JK-wbYDR96tHZhuzSnqQpWELyyCAMS2CvkI89KNYdRbdwXEphKwgdgQdykeAkJ28vWhLvKMYiJZLeXEphxF0pb2NCJT7ZY9durW2v6_fVSIdvmw7kEk8MsaEc8a76Yn5vMHTFzNteSASZX8gkv4Ix9jQRY3itRhRwBNncxn-WfdVz73_dAuIe3IY40D-Wyn9twHz47Zx2V6dvxZ7GyoQo_Ob60DxjoU2XdMxmbkocvWpv-laMYm8AhpgVuF8c-meigFIk2nzrkfJOWmjH03C4lsa1c9NRtaGA-NwhK_h-JALxIPrNvc3y-27uK9fw248n-NwhK_h-ze0F-pXh_3h.; sso-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzU1NTE2MTUsImlhdCI6MTc3NDk0NjgxNSwiaWQiOjE4MTQ0NDkyMzksIm1haWwiOiJ6aG9uZ3dlaUAxMjNwYW4uY29tIiwibmlja25hbWUiOiLlpKkgIOmAmuiLkTI05Lq65b6XIiwic3VwcGVyIjpmYWxzZSwidXNlcm5hbWUiOjE1Njg2Mjc1MjYwLCJ2Ijo5OX0.5lAPveusVD05YlUc4FncJljW3dhU9JmriJHvagtzW7E' \
+  -H 'LoginUuid: 2708286f045340621c45d63fc04c6126' \
+  -H 'Origin: https://dev2.123pan.com:8443' \
+  -H 'Pragma: no-cache' \
+  -H 'Referer: https://dev2.123pan.com:8443/' \
+  -H 'Sec-Fetch-Dest: empty' \
+  -H 'Sec-Fetch-Mode: cors' \
+  -H 'Sec-Fetch-Site: same-origin' \
+  -H 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' \
+  -H 'app-version: 3200' \
+  -H 'devicemodel: M2002J9E' \
+  -H 'devicename: pan123' \
+  -H 'devicetype: M2002J9E' \
+  -H 'osversion: Android_11' \
+  -H 'platform: android' \
+  -H 'sec-ch-ua: "Chromium";v="146", "Not-A.Brand";v="24", "Google Chrome";v="146"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'x-app-version: 3.2.0' \
+  -H 'x-channel: 1007' \
+  --data-raw '{"passport":"15686275260","platformAttr":"web","captcha":"{\"sceneId\":\"unts8f61\",\"certifyId\":\"Ljs1sRCWo3\",\"deviceToken\":\"V0VCI2FiMDM0ZWMwNjQzZjkxMzk5ZWIzM2UwNjJkYzdmYWUxLWgtMTc3NDk0NzYyMjU1NC1hZTZlNjU5NjI4Yjg0MWJmODZmYzQ5M2FjMGFmMDg0NyN2RTVPdXBDSkh4MFVYaUQ0TlUwWFVGZFFHZHdDYVZ5Uzgxb0JaREdBWStMRjNYRjkwNCtONWhWeHdnRExuVGFKcHFjWGJBdzRCSDM4SWFIZEpMUDZIdnJSaFFabmsxcWtNUlFGT21UYXRTcGxvN0YvcEJWYUVpdGFPNlZMR1pTUFZiSlpOTzI3Z1BXUzdySm03ekxESFNqdXNyTmZVVU5aSGdGVU84OWY2NEF0WkNjLzdUeTVHUk5JMkwxemxDWU9DTndCUmM1MmZUWmtQZ1BxUzk0MkYvQTR2VWZ6NDByM0RDRnM0bU9GRC93ZHRsTFQyZ0lrVEpGRjBWTmFHd2xmcGhFMlFxN09XRTA3VnNHdlZkbE1JYURFdW15TWVzNnQxTDlGY0s5b0pMMnA0ZzRyZmNJbGlqOGF1aVFUTkRmaURyb1hhWTNyYlIvUG5tbGFPNHNvdytETm1sZmYyVlMyVllBSTcrNUo5c2ZkSDBEd3F1NThiV2pVNkhpcEZ6UmdWS1Y0bEtjUXF4VjRqQVNEY05VOXpHMHNWNUVwUFIvc05MeTNhZnBpVDhaL0VNSnZNZUJBL3ZNSEhoam90U0xpVCtLMVE4SWtxTjY1VDFyejJXZjMrUk0wQW4xUlkzNnR3MWxqNmJ2OGJwU3RUZWFsSVZFZFdzYW0zdnFLdTlrMmJFb0ZTUUgxa3N2anFkdzYra21vYVRPWVF0NFQvUWdrRG1uUjFka0hvdUxEU0dMOXh3SmlQcnJKdm1FRURTU20yWnI3VjZsUU9wVnFaVzJHTm1ubEdIRDlCYVFDYzlIQjF5Wnphd29VMW1Yb0RLZkdRL09INXFuQ0tQYWQvRWZNdEt3TTAxcDBMV25jQkJZQnJEa3hic0xPTHdhY3BJNzRlT0tZTWVOMmh5V3NVRFg3NkVoZERVN0k1S0NxclJIT2ZMV25NUDJ5Y21rMXZKaFJqeWQ4ZEpwL25mRHNrbkRERjZBZWd2Mzg5OTEwMCszeVRRdXpSV1VzVjU0UzYzNUh3Y09wQmhNaTVyMHZVRzk0TmIrWElRPT0jMzUzI2YwZDFmYTk3MWQzMzY4N2QyZDVlY2I1Mzg2ZmM2NWFk\",\"data\":\"JRMlgg0hWARASQIXem9E5R/he2g+fSlcth0XPkN3BwNZd0WhH0AcfTobBo4aGiYpNKIuPQ5QKB3mgNwChJMYAX9DC1s7SWYTE03eYhFAGG4BWS0XDA9CQPNYT39tGzDWQd+7EhIYXRELWmpAgZcF9OJ3hoR4rSxKAQC6HqgAj6AOryxTIDURHAoCZRVORFlVKXdy+wVsZl4JcCZOwWOYHXBFdfMqtghyFFB0DR0Xazl7mjFOBvmqIwyirhh/aZs9VjkCAg==\"}","sceneId":"unts8f61"}'
