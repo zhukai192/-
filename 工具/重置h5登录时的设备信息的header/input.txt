@@ -1,0 +1,11 @@
+url:https://dev2.123pan.com:8443/api/restful/goapi/v1/history/list?auth-key=1775017792-654933041-44f6466f20d2ea57b17e413be8755a1a&pageSize=6&lastId=0
+method:GET
+requestTime:2026.04.01-12:29:52:768
+responseTime:2026.04.01-12:29:52:843
+duration:75ms
+body:null
+params:{
+  "pageSize": 6,
+  "lastId": 0
+}
+header:{Content-Type: application/json, Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzU2MjI1OTEsImlhdCI6MTc3NTAxNzc5MSwiaWQiOjE4MTQ0NDIzMDIsIm1haWwiOiIiLCJuaWNrbmFtZSI6IjE3MnMyMjIzIiwic3VwcGVyIjpmYWxzZSwidXNlcm5hbWUiOjE3NjExMzQyMzg5LCJ2IjowfQ.xTb9TIG4vULIRbHT3yKaY6SLsmejkn0W23QWGTrFVaw, app-version: 3200, platform: android, devicename: Redmi, devicetype: 22101317C, devicemodel: 22101317C, osversion: Android_12, x-channel: 1007, x-app-version: 3.2.0, LoginUuid: 10e9eb6911a0dddbe8c48947ea8d6f3b, user-agent: 123pan/v3.2.0(Android_12;Redmi)}

@@ -1,0 +1,10 @@
+{
+  "name": "h5-login-headers-from-curl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extract curl -H headers from input.txt to JS object",
+  "main": "1.js",
+  "scripts": {
+    "start": "node 1.js"
+  }
+}
