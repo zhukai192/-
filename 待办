@@ -19,9 +19,15 @@ release/app-file-multi-select-optimization
 123pan-mobile把预发和线上分开
 ***********************************************************************
 主站域名修改
-frontend
+
+跳转到官网的代码
+跳转到注册页的代码
+frontend,123pan-ssr,123pan-cross-frontend,phoenix-share,123pan-image-hosting,Nimbus
 release-update-main-domain
+
 分享页交互
 只需要做一部分
+123pan-ssr,phoenix-share
+release-share-page-payment-flow
 ***********************************************************************
 
