@@ -16,7 +16,8 @@ release/app-file-multi-select-optimization
 123pan-mobile把预发和线上分开
 ***********************************************************************
 主站域名修改
-frontend,123pan-ssr,123pan-cross-frontend,phoenix-share,123pan-image-hosting,Nimbus
+小程序 frontend升级版本号
+frontend,123pan-ssr,123pan-cross-frontend,phoenix-share,123pan-image-hosting,Nimbus,123pan-uni-app
 release-update-main-domain
 
 分享页交互
@@ -25,6 +26,7 @@ release-update-main-domain
 release-share-page-payment-flow
 
 移动端关于我们页补充备案号及资质信息
+123pan-mobile
 release-about-us-license
 ***********************************************************************
 
